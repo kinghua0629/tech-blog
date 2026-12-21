@@ -20,9 +20,9 @@
   "dependencies": {
     "@astrojs/check": "^0.9.12",
     "@astrojs/cloudflare": "^14.4.11",
-    "@astrojs/compiler-rs": "^0.5.3",
+    "@astrojs/compiler-rs": "^0.6.0",
     "@astrojs/markdown-remark": "^7.4.0",
-    "@astrojs/markdown-satteri": "^0.4.10",
+    "@astrojs/markdown-satteri": "^0.5.0",
     "@astrojs/mdx": "^8.2.0",
     "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.7",
@@ -68,15 +68,15 @@
     "remark-directive": "^4.0.0",
     "remark-math": "^6.0.0",
     "remark-sectionize": "^2.1.0",
-    "sanitize-html": "^2.18.2",
-    "satori": "^0.64.3",
+    "sanitize-html": "^2.19.0",
+    "satori": "^0.67.1",
     "satteri": "^0.11.7",
     "sharp": "^0.35.6",
     "stylus": "^0.64.0",
-    "svelte": "^5.60.2",
+    "svelte": "^5.61.1",
     "typescript": "6.0.3",
     "unist-util-visit": "^5.2.0",
-    "wrangler": "^4.173.1"
+    "wrangler": "^4.176.0"
   },
   "devDependencies": {
     "@astrojs/ts-plugin": "^1.11.1",
