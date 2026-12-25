@@ -50,7 +50,7 @@
     "expressive-code-language-badge": "^2.0.0",
     "glob": "^15.0.0",
     "hastscript": "^9.0.3",
-    "katex": "^0.19.1",
+    "katex": "^0.19.2",
     "l2d-widget": "^0.1.2",
     "mdast-util-to-string": "^4.0.0",
     "node-addon-api": "^8.9.2",
