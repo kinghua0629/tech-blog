@@ -16,6 +16,7 @@ import rehypeKatex from "rehype-katex";
 import "katex/dist/contrib/mhchem.mjs"; // 加载 mhchem 扩展
 import cloudflare from "@astrojs/cloudflare";
 import mdx from "@astrojs/mdx";
+import react from "@astrojs/react";
 import { pluginCollapsible } from "expressive-code-collapsible"; /* Collapsible */
 import { pluginLanguageBadge } from "expressive-code-language-badge"; /* Language Badge */
 import rehypeCallouts from "rehype-callouts";
@@ -198,6 +199,7 @@ export default defineConfig({
 			},
 		}),
 		svelte(),
+		react(),
 		sitemap({
 			filter: (page) => {
 				// 根据页面开关配置过滤sitemap

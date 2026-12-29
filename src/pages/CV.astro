@@ -2,7 +2,10 @@
 import { getEntry, render } from "astro:content";
 import "katex/dist/katex.min.css";
 import Markdown from "@components/common/Markdown.astro";
+import CvViewer from "@components/features/cv/CvViewer";
 import MainGridLayout from "@/layouts/MainGridLayout.astro";
+
+const CV_URL = "https://kinghua0629.github.io/myCV/cv-1.pdf";
 
 const cvPost = await getEntry("spec", "cv");
 
@@ -18,6 +21,7 @@ const { Content } = await render(cvPost);
             <Markdown class="mt-2">
                 <Content />
             </Markdown>
+            <CvViewer client:load src={CV_URL} fileName="Ziwen-Hua-CV.pdf" />
         </div>
     </div>
 </MainGridLayout>

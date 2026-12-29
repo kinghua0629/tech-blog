@@ -1,0 +1,10 @@
+/* Keep the transparent text layer invisible on selection so it only shows the
+ * highlight rather than a shifted second copy of the text. */
+.react-pdf__Page .textLayer :not(br)::selection {
+	color: transparent;
+	background: rgb(28 124 255 / 0.25);
+}
+
+.react-pdf__Page canvas {
+	display: block;
+}
