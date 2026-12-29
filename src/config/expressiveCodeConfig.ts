@@ -24,9 +24,19 @@ export const expressiveCodeConfig: ExpressiveCodeConfig = {
 		defaultCollapsed: true, // 默认折叠长代码块
 	},
 
-	// 语言徽章插件配置
+	// 语言徽章插件配置（在代码块右上角显示语言名称文本）
 	pluginLanguageBadge: {
 		// 是否启用语言徽章插件
 		enable: true,
+	},
+
+	// 语言Logo插件配置（在代码块右下角显示语言图标）
+	pluginLanguageLogo: {
+		// 是否启用语言Logo插件
+		enable: false,
+		// Logo颜色模式: "mono" | "original" | "theme" | "#ff6600"
+		color: "mono",
+		// 需要排除的语言列表
+		excludedLangs: [],
 	},
 };

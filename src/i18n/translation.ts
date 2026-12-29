@@ -1,7 +1,9 @@
 import { siteConfig } from "../config";
 import type I18nKey from "./i18nKey";
 import { en } from "./languages/en";
+import { es } from "./languages/es";
 import { ja } from "./languages/ja";
+import { ko } from "./languages/ko";
 import { ru } from "./languages/ru";
 import { zh_CN } from "./languages/zh_CN";
 import { zh_TW } from "./languages/zh_TW";
@@ -23,6 +25,10 @@ const map: { [key: string]: Translation } = {
 	ja_jp: ja,
 	ru: ru,
 	ru_ru: ru,
+	ko: ko,
+	ko_kr: ko,
+	es: es,
+	es_es: es,
 };
 
 export function getTranslation(lang: string): Translation {
