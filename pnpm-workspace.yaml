@@ -1,28 +1,13 @@
+packages:
+  - '.'
 allowBuilds:
   esbuild: true
   sharp: true
   swup: true
   workerd: true
-minimumReleaseAge: 1440
 minimumReleaseAgeExclude:
-  - '@astrojs/compiler-binding-darwin-arm64@0.2.3'
-  - '@astrojs/compiler-binding-darwin-x64@0.2.3'
-  - '@astrojs/compiler-binding-linux-arm64-gnu@0.2.3'
-  - '@astrojs/compiler-binding-linux-arm64-musl@0.2.3'
-  - '@astrojs/compiler-binding-linux-x64-gnu@0.2.3'
-  - '@astrojs/compiler-binding-linux-x64-musl@0.2.3'
-  - '@astrojs/compiler-binding-wasm32-wasi@0.2.3'
-  - '@astrojs/compiler-binding-win32-arm64-msvc@0.2.3'
-  - '@astrojs/compiler-binding-win32-x64-msvc@0.2.3'
-  - '@astrojs/compiler-binding@0.2.3'
-  - '@astrojs/compiler-rs@0.2.3'
-  - '@iconify-json/material-symbols@1.2.81'
-  - '@expressive-code/core@0.44.0'
-  - '@expressive-code/plugin-collapsible-sections@0.44.0'
-  - '@expressive-code/plugin-frames@0.44.0'
-  - '@expressive-code/plugin-line-numbers@0.44.0'
-  - '@expressive-code/plugin-shiki@0.44.0'
-  - '@expressive-code/plugin-text-markers@0.44.0'
-  - astro-expressive-code@0.44.0
-  - expressive-code@0.44.0
-  - rehype-expressive-code@0.44.0
+  - '@astrojs/runtime@0.1.6'
+  - '@astrojs/vite-plugin-astro@0.1.9'
+  - astro@7.5.4
+overrides:
+  katex: "^0.19.4"

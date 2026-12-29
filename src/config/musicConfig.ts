@@ -10,6 +10,9 @@ export const musicPlayerConfig: MusicPlayerConfig = {
 	// 是否在导航栏显示音乐播放器入口
 	showInNavbar: false,
 
+	// 是否在侧边栏显示音乐播放器组件
+	showInSidebar: false,
+
 	// 使用方式："meting" 使用 Meting API，"local" 使用本地音乐列表
 	mode: "local",
 
@@ -21,6 +24,9 @@ export const musicPlayerConfig: MusicPlayerConfig = {
 
 	// 是否显启用歌词
 	showLyrics: true,
+
+	// 是否启用底部悬浮歌词
+	showFloatingLyrics: false,
 
 	// Meting API 配置
 	meting: {
