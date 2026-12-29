@@ -63,7 +63,7 @@
     "expressive-code-collapsible": "^1.1.0",
     "expressive-code-language-badge": "^2.0.0",
     "github-slugger": "^2.0.0",
-    "glob": "^15.0.17",
+    "glob": "^15.0.18",
     "gray-matter": "^4.0.3",
     "hast-util-from-html": "^2.1.0",
     "hastscript": "^9.0.3",
