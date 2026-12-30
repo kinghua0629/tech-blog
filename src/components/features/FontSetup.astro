@@ -35,12 +35,12 @@ const SYSTEM_FONT_STACK =
 const MONO_FONT_STACK =
 	'ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace';
 const selectedFontVars = selectedIds.filter((v) => v !== "system");
-const bodyFontFamily =
-	selectedFontVars.length > 0
-		? [...selectedFontVars.map((v) => `var(${v})`), SYSTEM_FONT_STACK].join(
-				", ",
-			)
-		: SYSTEM_FONT_STACK;
+const chineseFont = fontConfig.enable ? fontConfig.chineseFont : undefined;
+const bodyFontFamily = [
+	...(chineseFont ? [`"${chineseFont.family}"`] : []),
+	...selectedFontVars.map((v) => `var(${v})`),
+	SYSTEM_FONT_STACK,
+].join(", ");
 
 // 各区域字体 CSS 变量值
 const bannerTitleFontVar = fontConfig.enable
@@ -59,6 +59,8 @@ const codeFontFamily = codeFontVar
 	? `var(${codeFontVar}, ${MONO_FONT_STACK})`
 	: MONO_FONT_STACK;
 ---
+
+{chineseFont && <link rel="stylesheet" href={chineseFont.stylesheet} />}
 
 <!-- Astro Font API: 自动下载、缓存并生成优化的 @font-face -->
 {Array.from(allCssVars).map((cssVar) => (
@@ -81,7 +83,8 @@ const codeFontFamily = codeFontVar
 
   ${
 		fontConfig.enable &&
-		(bannerTitleFontVar ||
+		(chineseFont ||
+			bannerTitleFontVar ||
 			bannerSubtitleFontVar ||
 			navbarTitleFontVar ||
 			selectedFontVars.length > 0)

@@ -88,8 +88,14 @@ export const fontConfig: FontSelectionConfig = {
 	// 是否启用自定义字体功能
 	enable: true,
 	// 当前选择的字体 CSS 变量名（对应上方 fonts 中的 cssVariable）
-	// 使用 "system" 表示系统字体（不加载任何自定义字体）
+	// 使用 "system" 表示系统字体（中文字体可单独设置）
 	selected: ["system"],
+	// 小米官方简体中文分片，英文和数字沿用 selected 字体。
+	chineseFont: {
+		family: "MiSans VF",
+		stylesheet:
+			"https://cdn-font.hyperos.mi.com/font/css?family=MiSans_VF:VF:Chinese_Simplify&display=swap",
+	},
 
 	// 各区域独立字体设置（填写上方 fonts 中的 cssVariable，留空则使用全局 selected 字体）
 	// 例如：bannerTitleFont: "--font-inter", 表示主页横幅主标题使用 Inter 字体

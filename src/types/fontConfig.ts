@@ -60,9 +60,11 @@ export type FontSelectionConfig = {
 	/**
 	 * 当前选择的字体 CSS 变量名，支持多个字体组合。
 	 * 填写 fontConfig.ts fonts 中定义的 cssVariable 值。
-	 * 使用 "system" 表示系统字体（不加载任何自定义字体）。
+	 * 使用 "system" 表示系统字体（中文字体可单独设置）。
 	 */
 	selected: string | string[];
+	/** 仅提供中文字符的外部字体样式表 */
+	chineseFont?: { family: string; stylesheet: string };
 	/** 各区域独立字体 CSS 变量名（留空则使用全局 selected 字体） */
 	bannerTitleFont?: string;
 	bannerSubtitleFont?: string;
