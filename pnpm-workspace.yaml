@@ -6,8 +6,24 @@ allowBuilds:
   swup: true
   workerd: true
 minimumReleaseAgeExclude:
-  - '@astrojs/runtime@0.1.6'
+  - '@astrojs/runtime@0.1.6 || 0.1.7'
   - '@astrojs/vite-plugin-astro@0.1.9'
-  - astro@7.5.4
+  - astro@7.5.4 || 7.5.5
+  - '@takumi-rs/core-darwin-arm64@2.25.0'
+  - '@takumi-rs/core-darwin-x64@2.25.0'
+  - '@takumi-rs/core-linux-arm64-gnu@2.25.0'
+  - '@takumi-rs/core-linux-arm64-musl@2.25.0'
+  - '@takumi-rs/core-linux-x64-gnu@2.25.0'
+  - '@takumi-rs/core-linux-x64-musl@2.25.0'
+  - '@takumi-rs/core-win32-arm64-msvc@2.25.0'
+  - '@takumi-rs/core-win32-x64-msvc@2.25.0'
+  - '@takumi-rs/core@2.25.0'
+  - '@takumi-rs/helpers@2.25.0'
+  - '@takumi-rs/wasm@2.25.0'
+  - glob@15.0.20
+  - minimatch@11.0.31
+  - rehype-code-group@2.1.1
+  - svelte@5.64.0
+  - takumi-js@2.25.0
 overrides:
   katex: "^0.19.4"
