@@ -255,11 +255,11 @@ importers:
         specifier: ^3.1.8
         version: 3.1.8
       '@mermanjs/node':
-        specifier: 0.11.0
-        version: 0.11.0
+        specifier: 0.14.0
+        version: 0.14.0
       '@mermanjs/web':
-        specifier: 0.11.0
-        version: 0.11.0
+        specifier: 0.14.0
+        version: 0.14.0
       '@napi-rs/wasm-runtime':
         specifier: ^1.3.1
         version: 1.3.1(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
@@ -2180,58 +2180,58 @@ packages:
   '@mdx-js/mdx@3.1.1':
     resolution: {integrity: sha512-f6ZO2ifpwAQIpzGWaBQT2TXxPv6z3RBzQKpVftEWN78Vl/YweF1uwussDx8ECAXVtr3Rs89fKyG9YlzUs9DyGQ==}
 
-  '@mermanjs/node-darwin-arm64@0.11.0':
-    resolution: {integrity: sha512-XNB/y0Rs+zmxXtndAIFbjhV2TbuX82nhXDkucUcumt/UPAB4vmUMIzM4G+ngYNkuVfqT3UZx9FJX/o//HKjebw==}
+  '@mermanjs/node-darwin-arm64@0.14.0':
+    resolution: {integrity: sha512-NXo7qrBWOmXZvhX6RdGKB48jaJBs0rwT0Mgbo+Ij+63CLrDXW3yP8OUD5LhGheSChnSkEpCz4MGbeshayvcTgg==}
     engines: {node: '>=22.0.0'}
     cpu: [arm64]
     os: [darwin]
 
-  '@mermanjs/node-darwin-x64@0.11.0':
-    resolution: {integrity: sha512-41B0xBkK2PjZNQ01nn28mvOWllLr07cHaiKzNdWESmf9zv3IYRwiEVSj1zvchCx3g1tLOxRuZrWwCXn2r04zDQ==}
+  '@mermanjs/node-darwin-x64@0.14.0':
+    resolution: {integrity: sha512-PGuoa7dfljIs4H+hJa5YeN6o5AWPNytj1cqcinK6TfQ++DrGSd8+nmz2+sbI2AhAA6ikcTsSF/WTWsMNKf1N2w==}
     engines: {node: '>=22.0.0'}
     cpu: [x64]
     os: [darwin]
 
-  '@mermanjs/node-linux-arm64-gnu@0.11.0':
-    resolution: {integrity: sha512-Yy5864y5t3EB+mcB++6JluPxBNiAwUX43ZDa3jdzJzXCH/UHr4qxzUlQZIFmD7n03SeJnd2i5LE3ReVNHePslg==}
+  '@mermanjs/node-linux-arm64-gnu@0.14.0':
+    resolution: {integrity: sha512-TWuHIMRDrmfGsoQclttdyT46eaqUsBfRjbipyrC2eprBJknzs9ep8hE9U7GaZ2M5zWXtyFU80GnwNYRhp5QMJw==}
     engines: {node: '>=22.0.0'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@mermanjs/node-linux-arm64-musl@0.11.0':
-    resolution: {integrity: sha512-17xYjIwhUrX96618IOkokL83gE+rehdbYU7Q2un9g8mknDJNZTo63Hp30gWBSegqoQUVKJ0z8lkSh/Kwil/smw==}
+  '@mermanjs/node-linux-arm64-musl@0.14.0':
+    resolution: {integrity: sha512-Tffp2JEeOzDSjmfhXXuNu0D50Kc0S3Lo7LO/9VdnQ2oGrPjskC3QYX6eJo13ia7x1ESHpESohbmZiXnQW18iVw==}
     engines: {node: '>=22.0.0'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@mermanjs/node-linux-x64-gnu@0.11.0':
-    resolution: {integrity: sha512-z57Fr38njiXvfyPOO+IJf109aeZUxP5498D+fQW4iYIX7HhpqZVTyZv2Zy+VgGzpfT9Hxs5/au7RJ0kJJB8T2A==}
+  '@mermanjs/node-linux-x64-gnu@0.14.0':
+    resolution: {integrity: sha512-Nsnz7WkadrtB8HUMe5b0j+4K7DJkF6Xgxps8kHRLyjXxXsOSPOOc+Eoq0G9BTIcrd+Mp+tt7yP6yK43OJeoTyQ==}
     engines: {node: '>=22.0.0'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@mermanjs/node-linux-x64-musl@0.11.0':
-    resolution: {integrity: sha512-O0HcJVEvE+GXu+gd8PYV2/J5UdI/tCQSGRpNg5bvXq8km1yq/rne8Qkbb5kSVPV6WdRdpWvWP/uGJYoIV7S7EA==}
+  '@mermanjs/node-linux-x64-musl@0.14.0':
+    resolution: {integrity: sha512-lc7K6UKCQahSk60PkB54L2OuvYUhw/1hu6UULfnw3DU5bT35ypiH6w1rPPlXM2TpsdUOuz0PDqS/rExBgjkzrg==}
     engines: {node: '>=22.0.0'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@mermanjs/node-win32-x64-msvc@0.11.0':
-    resolution: {integrity: sha512-A515+VQIf39/4ZjpMwF3OpaYO+Fg6R+Jyyq92It0bU3iv37y/Dtdzj+yalrdLTCdQjQRYRLxokQ8FG97WYw2bg==}
+  '@mermanjs/node-win32-x64-msvc@0.14.0':
+    resolution: {integrity: sha512-iHRNmZAeS8TrNFnBANA8DLLtGKtx3uPkPzqkuKVFSNg+i1O1c1omSMmZn+ZpgqOjlJ0O+3SHikfb3xpVPZw9eA==}
     engines: {node: '>=22.0.0'}
     cpu: [x64]
     os: [win32]
 
-  '@mermanjs/node@0.11.0':
-    resolution: {integrity: sha512-k95lT1huQh+7VCSXTG5zfmRo3i87bdnzWhh/VetX9ns1fCpivbMP2sANgLc4n+3BXDYLXZ8cIVwKmKThYHN9fg==}
+  '@mermanjs/node@0.14.0':
+    resolution: {integrity: sha512-yieazfHO48QpM7vCl5L3VTqQhfwHQmi/vPVsG2Mg85iXwz03rZk76WJJSu/lxf6K6cGN40ZF+b3LTDCGKYRA/A==}
     engines: {node: '>=22.0.0'}
 
-  '@mermanjs/web@0.11.0':
-    resolution: {integrity: sha512-aZRrRuaR2ISGZ95bXddL9ZUNwXbkMQc4fR9DsBEd+PjmfVGZol1YQUz1WStBLPFcES1xF82FaDLI+QiNLBdibQ==}
+  '@mermanjs/web@0.14.0':
+    resolution: {integrity: sha512-C6WHz5DcRbwGw+c+cqh8CBlBvk4RT1zazmtWxkkcJ0C/r9KFq8FmNu450toKoHeGqHObSiTKQpLQvopR3yO+iw==}
 
   '@napi-rs/canvas-android-arm64@1.2.1':
     resolution: {integrity: sha512-CtM+0Xieqc8jMyIm6sPLbnvDut4/BmSAP+HQnbbwPcw3ZG+bY1NhwndtpOzAPcNbIPyWuiShSF99/Ja7vYeXbw==}
@@ -8448,38 +8448,38 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@mermanjs/node-darwin-arm64@0.11.0':
+  '@mermanjs/node-darwin-arm64@0.14.0':
     optional: true
 
-  '@mermanjs/node-darwin-x64@0.11.0':
+  '@mermanjs/node-darwin-x64@0.14.0':
     optional: true
 
-  '@mermanjs/node-linux-arm64-gnu@0.11.0':
+  '@mermanjs/node-linux-arm64-gnu@0.14.0':
     optional: true
 
-  '@mermanjs/node-linux-arm64-musl@0.11.0':
+  '@mermanjs/node-linux-arm64-musl@0.14.0':
     optional: true
 
-  '@mermanjs/node-linux-x64-gnu@0.11.0':
+  '@mermanjs/node-linux-x64-gnu@0.14.0':
     optional: true
 
-  '@mermanjs/node-linux-x64-musl@0.11.0':
+  '@mermanjs/node-linux-x64-musl@0.14.0':
     optional: true
 
-  '@mermanjs/node-win32-x64-msvc@0.11.0':
+  '@mermanjs/node-win32-x64-msvc@0.14.0':
     optional: true
 
-  '@mermanjs/node@0.11.0':
+  '@mermanjs/node@0.14.0':
     optionalDependencies:
-      '@mermanjs/node-darwin-arm64': 0.11.0
-      '@mermanjs/node-darwin-x64': 0.11.0
-      '@mermanjs/node-linux-arm64-gnu': 0.11.0
-      '@mermanjs/node-linux-arm64-musl': 0.11.0
-      '@mermanjs/node-linux-x64-gnu': 0.11.0
-      '@mermanjs/node-linux-x64-musl': 0.11.0
-      '@mermanjs/node-win32-x64-msvc': 0.11.0
+      '@mermanjs/node-darwin-arm64': 0.14.0
+      '@mermanjs/node-darwin-x64': 0.14.0
+      '@mermanjs/node-linux-arm64-gnu': 0.14.0
+      '@mermanjs/node-linux-arm64-musl': 0.14.0
+      '@mermanjs/node-linux-x64-gnu': 0.14.0
+      '@mermanjs/node-linux-x64-musl': 0.14.0
+      '@mermanjs/node-win32-x64-msvc': 0.14.0
 
-  '@mermanjs/web@0.11.0': {}
+  '@mermanjs/web@0.14.0': {}
 
   '@napi-rs/canvas-android-arm64@1.2.1':
     optional: true
